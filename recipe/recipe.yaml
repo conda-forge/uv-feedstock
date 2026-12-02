@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.13.11"
+  version: "0.13.12"
 
 package:
   name: uv
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/astral-sh/uv/releases/download/${{ version }}/source.tar.gz
-  sha256: e57d04a4897d3e52e0cf64893ae842d8e9c02e039aae0ef2bd10e536e983a634
+  sha256: c3fcddb295f5f5aba36d233a4d8986b306763b808bfa213b593075d28749c918
   patches:
     - 0000-no-link-static-vc-runtime.patch
     - 0001-no-writeln-space-colon.patch
